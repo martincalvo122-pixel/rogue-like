@@ -1,0 +1,90 @@
+/* ================================
+   ROBOT ROGUE
+   Estilo Terminal Verde Neón
+================================ */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:#050505;
+
+    color:#00ff66;
+
+    font-family:Consolas, monospace;
+
+    display:flex;
+
+    justify-content:center;
+
+    padding:30px;
+
+}
+
+#game{
+
+    width:900px;
+
+}
+
+header{
+
+    border:2px solid #00ff66;
+
+    padding:20px;
+
+    text-align:center;
+
+    box-shadow:0 0 20px #00ff66;
+
+    margin-bottom:25px;
+
+}
+
+header h1{
+
+    font-size:42px;
+
+    letter-spacing:6px;
+
+    text-shadow:
+        0 0 10px #00ff66,
+        0 0 25px #00ff66;
+
+}
+
+header p{
+
+    margin-top:10px;
+
+}
+
+main{
+
+    border:2px solid #00ff66;
+
+    padding:25px;
+
+    min-height:300px;
+
+    background:#101010;
+
+    box-shadow:0 0 15px #00ff66;
+
+}
+
+h2{
+
+    margin-bottom:15px;
+
+}
+
+p{
+
+    margin-bottom:10px;
+
+}
